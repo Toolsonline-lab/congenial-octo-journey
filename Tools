@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html>
+<html b:version="2" xmlns='http://www.w3.org/1999/xhtml' xmlns:b='http://www.google.com/2005/gml/b' xmlns:data='http://www.google.com/2005/gml/data' xmlns:expr='http://www.google.com/2005/gml/expr'>
+<head>
+  <title>Online Tools Hub - Free SEO Tools</title>
+  <meta content='width=device-width, initial-scale=1' name='viewport'/>
+  <style>
+    body {font-family: Arial; margin:0; padding:0; background:#f4f4f4;}
+    header {background:#222; color:#fff; padding:20px; text-align:center; font-size:28px;}
+    .container {max-width:1200px; margin:auto; padding:20px;}
+    .tool-card {background:#fff; padding:20px; border-radius:10px; margin-bottom:20px; box-shadow:0 0 10px rgba(0,0,0,0.1);}    
+    h2 {margin-top:0;}
+    textarea, input {width:100%; padding:10px; margin-top:10px; border-radius:5px; border:1px solid #ddd;}
+    button {padding:10px 20px; border:none; background:#007bff; color:#fff; border-radius:5px; cursor:pointer; margin-top:10px;}
+    button:hover {background:#0056b3;}
+  </style>
+</head>
+<body>
+<header>Online Tools Hub - 20 Free Browser Tools</header>
+<div class="container">
+
+  <!-- TOOL 1: WORD COUNTER -->
+  <div class="tool-card">
+    <h2>Word Counter</h2>
+    <textarea id="wc_input" placeholder="Type or paste text..."></textarea>
+    <button onclick="countWords()">Count Words</button>
+    <p id="wc_output"></p>
+  </div>
+
+  <!-- TOOL 2: CHARACTER COUNTER -->
+  <div class="tool-card">
+    <h2>Character Counter</h2>
+    <textarea id="cc_input"></textarea>
+    <button onclick="countChars()">Count Characters</button>
+    <p id="cc_output"></p>
+  </div>
+
+  <!-- TOOL 3: JSON Formatter -->
+  <div class="tool-card">
+    <h2>JSON Formatter</h2>
+    <textarea id="json_input" placeholder="Paste JSON..."></textarea>
+    <button onclick="formatJSON()">Format JSON</button>
+    <pre id="json_output"></pre>
+  </div>
+
+  <!-- TOOL 4: Base64 Encoder -->
+  <div class="tool-card">
+    <h2>Base64 Encoder</h2>
+    <textarea id="b64e_input"></textarea>
+    <button onclick="encodeB64()">Encode</button>
+    <textarea id="b64e_output"></textarea>
+  </div>
+
+  <!-- TOOL 5: Base64 Decoder -->
+  <div class="tool-card">
+    <h2>Base64 Decoder</h2>
+    <textarea id="b64d_input"></textarea>
+    <button onclick="decodeB64()">Decode</button>
+    <textarea id="b64d_output"></textarea>
+  </div>
+
+  <!-- TOOL 6: PASSWORD GENERATOR -->
+  <div class="tool-card">
+    <h2>Password Generator</h2>
+    <button onclick="genPassword()">Generate Password</button>
+    <input id="pg_output"/>
+  </div>
+
+  <!-- TOOL 7: URL Encoder -->
+  <div class="tool-card">
+    <h2>URL Encoder</h2>
+    <textarea id="url_e_input"></textarea>
+    <button onclick="encodeURL()">Encode</button>
+    <textarea id="url_e_output"></textarea>
+  </div>
+
+  <!-- TOOL 8: URL Decoder -->
+  <div class="tool-card">
+    <h2>URL Decoder</h2>
+    <textarea id="url_d_input"></textarea>
+    <button onclick="decodeURL()">Decode</button>
+    <textarea id="url_d_output"></textarea>
+  </div>
+
+  <!-- TOOL 9: TEXT TO UPPERCASE -->
+  <div class="tool-card">
+    <h2>Text to Uppercase</h2>
+    <textarea id="upper_input"></textarea>
+    <button onclick="toUpper()">Convert</button>
+    <textarea id="upper_output"></textarea>
+  </div>
+
+  <!-- TOOL 10: TEXT TO LOWERCASE -->
+  <div class="tool-card">
+    <h2>Text to Lowercase</h2>
+    <textarea id="lower_input"></textarea>
+    <button onclick="toLower()">Convert</button>
+    <textarea id="lower_output"></textarea>
+  </div>
+
+  <!-- TOOL 11: REMOVE EXTRA SPACES -->
+  <div class="tool-card">
+    <h2>Remove Extra Spaces</h2>
+    <textarea id="res_input"></textarea>
+    <button onclick="removeSpaces()">Clean</button>
+    <textarea id="res_output"></textarea>
+  </div>
+
+  <!-- TOOL 12: TEXT REVERSER -->
+  <div class="tool-card">
+    <h2>Text Reverser</h2>
+    <textarea id="rev_input"></textarea>
+    <button onclick="reverseText()">Reverse</button>
+    <textarea id="rev_output"></textarea>
+  </div>
+
+  <!-- TOOL 13: NUMBER SORTER -->
+  <div class="tool-card">
+    <h2>Number Sorter</h2>
+    <textarea id="sort_input" placeholder="1,5,3,9,2..."></textarea>
+    <button onclick="sortNumbers()">Sort</button>
+    <textarea id="sort_output"></textarea>
+  </div>
+
+  <!-- TOOL 14: CASE SWITCHER -->
+  <div class="tool-card">
+    <h2>Case Switcher</h2>
+    <textarea id="case_input"></textarea>
+    <button onclick="switchCase()">Switch Case</button>
+    <textarea id="case_output"></textarea>
+  </div>
+
+  <!-- TOOL 15: HTML ENCODER -->
+  <div class="tool-card">
+    <h2>HTML Encoder</h2>
+    <textarea id="html_e_input"></textarea>
+    <button onclick="encodeHTML()">Encode</button>
+    <textarea id="html_e_output"></textarea>
+  </div>
+
+  <!-- TOOL 16: HTML DECODER -->
+  <div class="tool-card">
+    <h2>HTML Decoder</h2>
+    <textarea id="html_d_input"></textarea>
+    <button onclick="decodeHTML()">Decode</button>
+    <textarea id="html_d_output"></textarea>
+  </div>
+
+  <!-- TOOL 17: RANDOM NUMBER GENERATOR -->
+  <div class="tool-card">
+    <h2>Random Number Generator</h2>
+    <input id="rng_min" placeholder="Min" type="number"/>
+    <input id="rng_max" placeholder="Max" type="number"/>
+    <button onclick="genRandom()">Generate</button>
+    <input id="rng_output"/>
+  </div>
+
+  <!-- TOOL 18: SHA-256 HASH -->
+  <div class="tool-card">
+    <h2>SHA-256 Hash Generator</h2>
+    <textarea id="sha_input"></textarea>
+    <button onclick="sha256()">Generate Hash</button>
+    <textarea id="sha_output"></textarea>
+  </div>
+
+  <!-- TOOL 19: IMAGE TO BASE64 -->
+  <div class="tool-card">
+    <h2>Image to Base64</h2>
+    <input id="img_input" type="file" accept="image/*"/>
+    <button onclick="imgToB64()">Convert</button>
+    <textarea id="img_output"></textarea>
+  </div>
+
+  <!-- TOOL 20: TEXT DUPLICATE REMOVER -->
+  <div class="tool-card">
+    <h2>Duplicate Line Remover</h2>
+    <textarea id="dup_input"></textarea>
+    <button onclick="removeDup()">Remove Duplicates</button>
+    <textarea id="dup_output"></textarea>
+  </div>
+
+</div>
+
+<script>
+function countWords(){let t=wc_input.value.trim();wc_output.innerText=t?t.split(/\s+/).length:"0 words";}
+function countChars(){cc_output.innerText=cc_input.value.length+" characters";}
+function formatJSON(){try{json_output.innerText=JSON.stringify(JSON.parse(json_input.value),null,2);}catch(e){json_output.innerText="Invalid JSON";}}
+function encodeB64(){b64e_output.value=btoa(b64e_input.value);} 
+function decodeB64(){b64d_output.value=atob(b64d_input.value);} 
+function genPassword(){pg_output.value=Math.random().toString(36).slice(2)+Math.random().toString(36).toUpperCase().slice(2);} 
+function encodeURL(){url_e_output.value=encodeURIComponent(url_e_input.value);} 
+function decodeURL(){url_d_output.value=decodeURIComponent(url_d_input.value);} 
+function toUpper(){upper_output.value=upper_input.value.toUpperCase();} 
+function toLower(){lower_output.value=lower_input.value.toLowerCase();} 
+function removeSpaces(){res_output.value=res_input.value.replace(/\s+/g," ").trim();} 
+function reverseText(){rev_output.value=rev_input.value.split("").reverse().join("");} 
+function sortNumbers(){sort_output.value=sort_input.value.split(',').map(Number).sort((a,b)=>a-b).join(', ');} 
+function switchCase(){case_output.value=case_input.value.split('').map(c=>c===c.toUpperCase()?c.toLowerCase():c.toUpperCase()).join('');} 
+function encodeHTML(){html_e_output.value=html_e_input.value.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));}
+function decodeHTML(){html_d_output.value=html_d_input.value.replace(/&lt;|&gt;|&amp;/g,c=>({'&lt;':'<','&gt;':'>','&amp;':'&'}[c]));}
+function genRandom(){rng_output.value=Math.floor(Math.random()*(rng_max.value-rng_min.value+1))+parseInt(rng_min.value);} 
+async function sha256(){const m=new TextEncoder().encode(sha_input.value);const h=await crypto.subtle.digest('SHA-256',m);sha_output.value=Array.from(new Uint8Array(h)).map(b=>b.toString(16).padStart(2,'0')).join('');}
+function imgToB64(){let f=img_input.files[0];let r=new FileReader();r.onload=()=>img_output.value=r.result;r.readAsDataURL(f);} 
+function removeDup(){dup_output.value=[...new Set(dup_input.value.split('\n'))].join('\n');}
+</script>
+</body>
+</html>
